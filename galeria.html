@@ -3,557 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galeria de Projetos | Hyago Garcia</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <meta name="description" content="Projetos de desenvolvimento full-stack, aplicações web e jogos de Hyago Garcia de Paiva.">
+    <title>Projetos | Hyago Garcia de Paiva</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/galeria.css">
-
+    <script src="assets/js/script.js" defer></script>
 </head>
 <body>
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
-    <header class="glass-nav">
-        <div class="container">
-            <div class="header-container">
-                <a href="index.html" class="logo">HG</a>
-                <nav class="nav-menu">
-                    <ul>
-                        <li><a href="index.html" class="nav-link">Início</a></li>
-                        <li><a href="index.html#projetos" class="nav-link">Portfólio</a></li>
-                        <li><a href="index.html#contato" class="nav-link">Contato</a></li>
-                        <li>
-                            <button class="theme-toggle" aria-label="Alternar tema">
-                                <i class="fas fa-moon"></i>
-                            </button>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Hyago Garcia de Paiva — início">HG<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+                <a href="index.html#sobre">Sobre</a>
+                <a href="index.html#experiencia">Experiência</a>
+                <a href="index.html#certificados">Certificados</a>
+                <a href="index.html#formacao">Formação</a>
+                <a href="index.html#projetos">Projetos</a>
+                <a class="nav-contact" href="index.html#contato">Contato <span aria-hidden="true">↗</span></a>
+            </nav>
         </div>
     </header>
 
-    <main>
-<<<<<<< HEAD
-        <section id="galeria">
-            <h2>Galeria de Sites</h2>
-            <div class="galeria-container">
-                <!-- Repetir este bloco para cada site -->
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 1/agendamento-salao/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005602.png" alt="Site 10">
-                        <p>Projeto 1</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 2/horas-trabalhadas/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005631.png" alt="Site 11">
-                        <p>Projeto 2</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 3/formar-grupos/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005640.png" alt="Site 12">
-                        <p>Projeto 3</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 4/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005553.png" alt="Site 9">
-                        <p>Projeto 4</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 5/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005352.png" alt="Site 2">
-                        <p>Projeto 5</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 6/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005338.png" alt="Site 1">
-                        <p>Projeto 6</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 7/Landing page modal/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005405.png" alt="Site 3">
-                        <p>Projeto 7</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 8/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005516.png" alt="Site 4">
-                        <p>Projeto 8</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 9/Cal final/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005432.png" alt="Site 5">
-                        <p>Projeto 9</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 10/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005443.png" alt="Site 6">
-                        <p>Projeto 10</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 11/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005505.png" alt="Site 7">
-                        <p>Projeto 11</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/Projeto 12/index.html" target="_blank">
-                        <img src="img galeria/Captura de tela 2024-09-13 005534.png" alt="Site 8">
-                        <p>Projeto 12</p>
-                    </a>
-                </div>
-                <div class="site-card">
-                    <a href="Todos projetos/namoro/index.html" target="_blank">
-                        <img src="img galeria/image.png" alt="Site 9">
-                        <p>Projeto Do meu Namoro</p>
-                    </a>
-                </div>
-                <!-- Fim do bloco de repetição -->
-=======
-        <section class="gallery-hero" data-aos="fade-up">
-            <div class="container">
-                <h1 class="gallery-title">Galeria de Projetos</h1>
-                <p class="gallery-subtitle">Explore minha coleção de trabalhos desenvolvidos com as mais modernas tecnologias front-end</p>
->>>>>>> fac949820ee41bcc28fd01eff688a63ec6f3b145
-            </div>
+    <main id="conteudo" class="gallery-main">
+        <section class="gallery-heading container">
+            <p class="eyebrow">Projetos de desenvolvimento</p>
+            <h1 class="section-heading">Ideias que viraram<br><span>projetos.</span></h1>
+            <p>Explore projetos web, aplicações e jogos que desenvolvi ao longo da minha jornada em tecnologia. Use a busca ou filtre por categoria.</p>
         </section>
 
-        <div class="container">
-            <div class="gallery-container">
-                <!-- Projeto 1 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005631.png" alt="Projeto 1">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Agendamento para Salão</h3>
-                        <p class="project-description">Sistema de agendamento online com interface intuitiva</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 1 (Cliente)/agendamento-salao/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
+        <section class="container" aria-label="Buscar e filtrar projetos">
+            <div class="gallery-controls">
+                <label class="project-search">
+                    <span aria-hidden="true">⌕</span>
+                    <span class="visually-hidden">Buscar projetos</span>
+                    <input type="search" id="project-search" placeholder="Buscar um projeto..." autocomplete="off">
+                </label>
+                <div class="project-filters" role="group" aria-label="Filtrar por categoria">
+                    <button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+                    <button class="project-filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+                    <button class="project-filter" type="button" data-filter="app" aria-pressed="false">Aplicações</button>
+                    <button class="project-filter" type="button" data-filter="game" aria-pressed="false">Jogos</button>
+                    <button class="project-filter" type="button" data-filter="academic" aria-pressed="false">Acadêmico</button>
                 </div>
-
-                <!-- Projeto 2 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005640.png" alt="Projeto 2">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Calculadora de Horas</h3>
-                        <p class="project-description">Ferramenta para cálculo de horas trabalhadas</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 2 (Horas)/horas-trabalhadas/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 3 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005602.png" alt="Projeto 3">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Formador de Grupos</h3>
-                        <p class="project-description">Sistema para divisão aleatória de grupos</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 3 (Grupos)/formar-grupos/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 4 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005553.png" alt="Projeto 4">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Landing Page Moderna</h3>
-                        <p class="project-description">Design responsivo com efeitos de parallax</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 4 (Moderno)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 5 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005352.png" alt="Projeto 5">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Dashboard Interativo</h3>
-                        <p class="project-description">Painel administrativo com gráficos dinâmicos</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 5 (Dashboard)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 6 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005338.png" alt="Projeto 6">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Loja Minimalista</h3>
-                        <p class="project-description">Design limpo e focado no conteúdo</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 6 (Minimalista)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 7 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005405.png" alt="Projeto 7">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Landing Page Basica</h3>
-                        <p class="project-description">HTML, CSS e JavaScript Puros e basico</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 7 (Landing page)/Landing page 1/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 8 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005516.png" alt="Projeto 8">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Loja de peças</h3>
-                        <p class="project-description">Layout responsivo com lightbox</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 8 (Loja carro)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 9 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005432.png" alt="Projeto 9">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Calculadora de Gravidez</h3>
-                        <p class="project-description">Calculadora com funções de "Tabelinha"</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 9 (Fertil)/Cal final/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 10 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005443.png" alt="Projeto 10">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Click click</h3>
-                        <p class="project-description">Jogo de Clicks</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 10 (Click)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 11 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005505.png" alt="Projeto 11">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Jogo da Cobrinha</h3>
-                        <p class="project-description">Jogo da cobrinha em HTML, CSS, e Js puros</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 11 (Jogo da cobra)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projeto 12 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Captura de tela 2024-09-13 005534.png" alt="Projeto 12">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Jogo da Memoria</h3>
-                        <p class="project-description">Apenas um jogo da memoria</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 12 (Jogo da Memoria)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 13 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/FlexBlog.png" alt="Projeto 13">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Flexblog</h3>
-                        <p class="project-description">Um blog feito com Flexbox</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 13 (FlexBlog)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 14 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Sk8.png" alt="Projeto 14">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">SK8 skates</h3>
-                        <p class="project-description">Loja de skates</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 14 (sk8)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 15 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Animais.png" alt="Projeto 15">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Animais</h3>
-                        <p class="project-description">Site mostrando animais extraordinarios</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 15 (Animais)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 16 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/calc.png" alt="Projeto 16">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Calculadora Web</h3>
-                        <p class="project-description">Uma calculadora web funcional</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 16 (calc)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 17 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/lista.png" alt="Projeto 17">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Lista de tarefas</h3>
-                        <p class="project-description">Site de Lista de Tarefas</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 17 (Lista)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 18 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/street.png" alt="Projeto 18">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Street sound</h3>
-                        <p class="project-description">Site sobre um Grupo de Hip-Hop</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 18 (street)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 19 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/Tesla.png" alt="Projeto 19">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Tesla </h3>
-                        <p class="project-description">Site da Tesla</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 19 (tesla)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Projeto 20 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/PI.png" alt="Projeto 20">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Proteja o Vale</h3>
-                        <p class="project-description">Concientizando a População</p>
-                        <div class="project-links">
-                            <a href="projetos/Projeto 20 (PI)/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            <a href="https://github.com/hyagoxd/PI-Vale#" class="project-link">
-                                <i class="fas fa-code"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Projeto 21 -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="assets/img galeria/namoro.png" alt="Projeto 20">
-                    </div>
-                    <div class="project-overlay">
-                        <h3 class="project-title">Meu relacionamento</h3>
-                        <p class="project-description">Meu amor Iara</p>
-                        <div class="project-links">
-                            <a href="projetos/namoro/index.html" target="_blank" class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </a>
-                            
-                        </div>
-                    </div>
-                </div>
-
             </div>
-        </div>
+            <p class="gallery-count" id="gallery-count" aria-live="polite">28 projetos</p>
+        </section>
+
+        <section class="container gallery-grid" id="project-list" aria-label="Lista de projetos">
+            <article class="gallery-card" data-category="app" data-search="agendamento salão cliente">
+                <a class="gallery-image" href="projetos/Projeto 1 (Cliente)/agendamento-salao/index.html" aria-label="Abrir Agendamento de Salão"><div class="project-art art-salon"><span>01</span><small>AGENDA</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Agendamento de Salão</h2><p>Interface para organizar horários e agendamentos de um salão.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="horas trabalhadas cálculo">
+                <a class="gallery-image" href="projetos/Projeto 2 (Horas)/horas-trabalhadas/index.html" aria-label="Abrir Horas Trabalhadas"><div class="project-art art-hours"><span>02</span><small>HORAS / DIA</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Horas Trabalhadas</h2><p>Ferramenta para calcular e acompanhar horas de trabalho.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="cpf validação formulário">
+                <a class="gallery-image" href="projetos/Projeto 3 (Grupos)/exercicio/index.html" aria-label="Abrir exercício de CPF"><div class="project-art art-cpf"><span>03</span><small>CPF · VALIDAÇÃO</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">EXERCÍCIO · JAVASCRIPT</p><h2>Validador de CPF</h2><p>Exercício de formulário e validação de documento.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="formador grupos sorteio">
+                <a class="gallery-image" href="projetos/Projeto 3 (Grupos)/formar-grupos/index.html" aria-label="Abrir Formador de Grupos"><div class="project-art art-groups"><span>03</span><small>GRUPOS · SORTEIO</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Formador de Grupos</h2><p>Ferramenta para dividir participantes em grupos.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="construction construção moderno landing page">
+                <a class="gallery-image" href="projetos/Projeto 4 (Moderno)/index.html" aria-label="Abrir projeto Construction"><div class="project-art art-construction"><span>04</span><small>CONSTRUCTION</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">SITE · RESPONSIVO</p><h2>Construction</h2><p>Site de apresentação para o segmento de construção.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="dashboard painel bootstrap">
+                <a class="gallery-image" href="projetos/Projeto 5 (Dashboard)/index.html" aria-label="Abrir Bootstrap Dashboard"><div class="project-art art-dashboard"><span>05</span><small>DASHBOARD</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · DASHBOARD</p><h2>Dashboard Bootstrap</h2><p>Estudo de interface para um painel web com Bootstrap.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="loja exemplo minimalista ecommerce">
+                <a class="gallery-image" href="projetos/Projeto 6 (Minimalista)/index.html" aria-label="Abrir Loja de Exemplo"><div class="project-art art-store"><span>06</span><small>LOJA ONLINE</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · E-COMMERCE</p><h2>Loja de Exemplo</h2><p>Estudo de layout para uma loja online minimalista.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="landing page inicial">
+                <a class="gallery-image" href="projeto inicial/landing page/index.html" aria-label="Abrir Landing Page inicial"><img src="assets/img/landing.png" alt="Prévia da landing page inicial" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · LANDING PAGE</p><h2>Landing Page inicial</h2><p>Um dos primeiros projetos de página web do portfólio.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="landing page responsiva">
+                <a class="gallery-image" href="projetos/Projeto 7 (Landing page)/Landing page 1/index.html" aria-label="Abrir Landing Page"><div class="project-art art-landing"><span>07</span><small>LANDING PAGE</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · LANDING PAGE</p><h2>Landing Page</h2><p>Projeto de página de apresentação para a web.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="landing page modal">
+                <a class="gallery-image" href="projetos/Projeto 7 (Landing page)/Landing page modal/index.html" aria-label="Abrir Landing Page Modal"><div class="project-art art-modal"><span>07</span><small>MODAL · WEB</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · INTERAÇÃO</p><h2>Landing Page Modal</h2><p>Variação da landing page com interação em modal.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="loja peças carro automotiva">
+                <a class="gallery-image" href="projetos/Projeto 8 (Loja carro)/index.html" aria-label="Abrir Loja de Peças de Carro"><div class="project-art art-car"><span>08</span><small>AUTO · PEÇAS</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · E-COMMERCE</p><h2>Loja de Peças de Carro</h2><p>Vitrine online para produtos e peças automotivas.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="gravidez período fértil calculadora principal">
+                <a class="gallery-image" href="projetos/Projeto 9 (Fertil)/Cal final/index.html" aria-label="Abrir Calculadoras de Gravidez e Período Fértil"><div class="project-art art-health"><span>09</span><small>CICLO · CALCULADORA</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Gravidez e Período Fértil</h2><p>Calculadora web relacionada ao ciclo menstrual e período fértil.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="gravidez idade porcentagem calculadora">
+                <a class="gallery-image" href="projetos/Projeto 9 (Fertil)/Cal1/index.html" aria-label="Abrir Calculadora de Porcentagem de Gravidez por Idade"><div class="project-art art-health"><span>09.1</span><small>IDADE · CÁLCULO</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Gravidez por Idade</h2><p>Variação da calculadora com resultado baseado na idade informada.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="gravidez período fértil calculadora versão 2">
+                <a class="gallery-image" href="projetos/Projeto 9 (Fertil)/cal2/index.html" aria-label="Abrir Calculadora de Gravidez e Período Fértil versão 2"><div class="project-art art-health"><span>09.2</span><small>PERÍODO FÉRTIL</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB · VARIAÇÃO</p><h2>Calculadora de Período Fértil</h2><p>Outra versão da aplicação de cálculo de período fértil.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="gravidez período fértil calculadora versão 3">
+                <a class="gallery-image" href="projetos/Projeto 9 (Fertil)/cal3/index.html" aria-label="Abrir Calculadora de Gravidez e Período Fértil versão 3"><div class="project-art art-health"><span>09.3</span><small>CICLO · WEB</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB · VARIAÇÃO</p><h2>Calculadora de Ciclo</h2><p>Versão adicional das calculadoras de ciclo e período fértil.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="menstruação próxima data calculadora">
+                <a class="gallery-image" href="projetos/Projeto 9 (Fertil)/cal5/index.html" aria-label="Abrir Calculadora da Próxima Menstruação"><div class="project-art art-health"><span>09.5</span><small>PRÓXIMA DATA</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Próxima Menstruação</h2><p>Calculadora para estimar a data do próximo ciclo.</p></div>
+            </article>
+            <article class="gallery-card" data-category="game" data-search="jogo quadrado click">
+                <a class="gallery-image" href="projetos/Projeto 10 (Click)/index.html" aria-label="Abrir Jogo do Quadrado"><div class="project-art art-click"><span>10</span><small>JOGO · CLICK</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">JOGO WEB</p><h2>Jogo do Quadrado</h2><p>Pequeno jogo de navegador com interação por clique.</p></div>
+            </article>
+            <article class="gallery-card" data-category="game" data-search="jogo cobrinha snake">
+                <a class="gallery-image" href="projetos/Projeto 11 (Jogo da cobra)/index.html" aria-label="Abrir Jogo da Cobrinha"><div class="project-art art-snake"><span>11</span><small>JOGO · SNAKE</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">JOGO WEB</p><h2>Jogo da Cobrinha</h2><p>Versão web do clássico jogo da cobrinha.</p></div>
+            </article>
+            <article class="gallery-card" data-category="game" data-search="jogo memória">
+                <a class="gallery-image" href="projetos/Projeto 12 (Jogo da Memoria)/index.html" aria-label="Abrir Jogo da Memória"><div class="project-art art-memory"><span>12</span><small>JOGO · MEMÓRIA</small></div><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">JOGO WEB</p><h2>Jogo da Memória</h2><p>Jogo de navegador para encontrar pares correspondentes.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="flexblog blog flexbox">
+                <a class="gallery-image" href="projetos/Projeto 13 (FlexBlog)/index.html" aria-label="Abrir FlexBlog"><img src="assets/img galeria/FlexBlog.png" alt="Prévia do FlexBlog" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · FLEXBOX</p><h2>FlexBlog</h2><p>Estudo de layout e organização de conteúdo com Flexbox.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="sk8 skate">
+                <a class="gallery-image" href="projetos/Projeto 14 (sk8)/index.html" aria-label="Abrir projeto SK8"><img src="assets/img galeria/Sk8.png" alt="Prévia do projeto SK8" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · DESIGN RESPONSIVO</p><h2>SK8</h2><p>Site com identidade visual inspirada no universo do skate.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="animais conteúdo">
+                <a class="gallery-image" href="projetos/Projeto 15 (Animais)/index.html" aria-label="Abrir projeto Animais"><img src="assets/img galeria/Animais.png" alt="Prévia do projeto Animais" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · CONTEÚDO</p><h2>Animais</h2><p>Projeto de apresentação de conteúdo sobre diferentes animais.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="calculadora web porcentagem">
+                <a class="gallery-image" href="projetos/Projeto 16 (calc)/index.html" aria-label="Abrir Calculadora"><img src="assets/img galeria/calc.png" alt="Prévia da calculadora web" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>Calculadora</h2><p>Calculadora interativa desenvolvida para o navegador.</p></div>
+            </article>
+            <article class="gallery-card" data-category="app" data-search="lista tarefas app">
+                <a class="gallery-image" href="projetos/Projeto 17 (Lista)/index.html" aria-label="Abrir App de Tarefas"><img src="assets/img galeria/lista.png" alt="Prévia do app de tarefas" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">APLICAÇÃO WEB</p><h2>App de Tarefas</h2><p>Aplicação de lista para organizar tarefas do dia a dia.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="música street sound hip hop">
+                <a class="gallery-image" href="projetos/Projeto 18 (street)/index.html" aria-label="Abrir projeto de música"><img src="assets/img galeria/street.png" alt="Prévia do projeto de música" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · MÚSICA</p><h2>Street Sound</h2><p>Site dedicado à música e à cultura hip-hop.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="tesla veículos interface">
+                <a class="gallery-image" href="projetos/Projeto 19 (tesla)/index.html" aria-label="Abrir projeto Tesla"><img src="assets/img galeria/Tesla.png" alt="Prévia do projeto Tesla" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">WEB · INTERFACE</p><h2>Tesla</h2><p>Recriação de uma experiência de navegação inspirada no site da Tesla.</p></div>
+            </article>
+            <article class="gallery-card" data-category="academic" data-search="vale ribeira preservação ambiental projeto acadêmico">
+                <a class="gallery-image" href="projetos/Projeto 20 (PI)/index.html" aria-label="Abrir projeto Vale do Ribeira"><img src="assets/img galeria/PI.png" alt="Prévia do projeto Vale do Ribeira" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">PROJETO ACADÊMICO</p><h2>Vale do Ribeira</h2><p>Projeto de conscientização sobre preservação ambiental na região.</p></div>
+            </article>
+            <article class="gallery-card" data-category="web" data-search="nossa história namoro pessoal">
+                <a class="gallery-image" href="projetos/namoro/index.html" aria-label="Abrir projeto Nossa História de Amor"><img src="assets/img galeria/namoro.png" alt="Prévia do projeto Nossa História de Amor" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a>
+                <div class="gallery-card-copy"><p class="experience-type">PROJETO PESSOAL</p><h2>Nossa História de Amor</h2><p>Uma página pessoal interativa criada como projeto especial.</p></div>
+            </article>
+        </section>
+        <p class="container no-projects" id="no-projects" hidden>Nenhum projeto encontrado. Tente outro termo ou filtro.</p>
+        <div class="container gallery-back"><a class="text-link" href="index.html#projetos">← Voltar ao portfólio</a></div>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">HG</div>
-                <div class="footer-links">
-                    <a href="index.html" class="footer-link">Início</a>
-                    <a href="index.html#projetos" class="footer-link">Portfólio</a>
-                    <a href="index.html#contato" class="footer-link">Contato</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/hyago-garcia-de-paiva-7523a7303/" target="_blank" class="social-link">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/hyagoxd" class="social-link">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                </div>
-                <p class="footer-copyright">&copy; 2025 Hyago Garcia. Todos os direitos reservados.</p>
-            </div>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="index.html" aria-label="Voltar ao início">HG<span>.</span></a>
+            <p>Construindo qualidade, um detalhe de cada vez.</p>
+            <span>© <span id="current-year">2026</span> Hyago Garcia de Paiva</span>
         </div>
     </footer>
-
-    <a href="#" class="back-to-top" id="backToTop">
-        <i class="fas fa-arrow-up"></i>
-    </a>
-
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-    <script src="assets/js/galeria.js"></script>
 </body>
 </html>

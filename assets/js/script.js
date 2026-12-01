@@ -1,173 +1,71 @@
-// JavaScript Moderno
-document.addEventListener('DOMContentLoaded', function() {
-    // Inicializa AOS (Animate On Scroll)
-    AOS.init({
-        duration: 800,
-        easing: 'ease-in-out',
-        once: true
-    });
+const menuToggle = document.querySelector('.menu-toggle');
+const siteNav = document.querySelector('.site-nav');
+const year = document.querySelector('#current-year');
 
-    // Cursor personalizado
-    const cursor = document.querySelector('.cursor');
-    const cursorFollower = document.querySelector('.cursor-follower');
-    
-    document.addEventListener('mousemove', (e) => {
-        cursor.style.left = e.clientX + 'px';
-        cursor.style.top = e.clientY + 'px';
-        
-        setTimeout(() => {
-            cursorFollower.style.left = e.clientX + 'px';
-            cursorFollower.style.top = e.clientY + 'px';
-        }, 100);
-    });
-    
-    // Adiciona classe active ao cursor quando em elementos interativos
-    const interactiveElements = document.querySelectorAll('a, button, .project-card, .skill-card, input, textarea');
-    
-    interactiveElements.forEach(el => {
-        el.addEventListener('mouseenter', () => {
-            cursor.classList.add('active');
-            cursorFollower.classList.add('active');
-        });
-        
-        el.addEventListener('mouseleave', () => {
-            cursor.classList.remove('active');
-            cursorFollower.classList.remove('active');
-        });
-    });
-
-    // Menu mobile toggle
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    
+if (menuToggle && siteNav) {
     menuToggle.addEventListener('click', () => {
-        menuToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
+        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Abrir menu' : 'Fechar menu');
+        siteNav.classList.toggle('is-open', !isOpen);
     });
-    
-    // Fecha o menu ao clicar em um link
-    const navLinks = document.querySelectorAll('.nav-link');
-    
-    navLinks.forEach(link => {
+
+    siteNav.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', () => {
-            menuToggle.classList.remove('active');
-            navMenu.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+            siteNav.classList.remove('is-open');
         });
     });
+}
 
-    // Alternador de tema claro/escuro
-    const themeToggle = document.querySelector('.theme-toggle');
-    const themeIcon = themeToggle.querySelector('i');
-    
-    themeToggle.addEventListener('click', () => {
-        document.documentElement.setAttribute('data-theme', 
-            document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'
-        );
-        
-        themeIcon.classList.toggle('fa-moon');
-        themeIcon.classList.toggle('fa-sun');
-    });
+if (year) {
+    year.textContent = String(new Date().getFullYear());
+}
 
-    // Efeito de scroll suave para links internos
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            
-            const targetId = this.getAttribute('href');
-            const targetElement = document.querySelector(targetId);
-            
-            if (targetElement) {
-                window.scrollTo({
-                    top: targetElement.offsetTop - 80,
-                    behavior: 'smooth'
-                });
-            }
+const projectList = document.querySelector('#project-list');
+
+if (projectList) {
+    const searchInput = document.querySelector('#project-search');
+    const filterButtons = document.querySelectorAll('.project-filter');
+    const cards = [...projectList.querySelectorAll('.gallery-card')];
+    const count = document.querySelector('#gallery-count');
+    const emptyState = document.querySelector('#no-projects');
+    let activeCategory = 'all';
+
+    const filterProjects = () => {
+        const searchTerm = searchInput.value.trim().toLocaleLowerCase('pt-BR');
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+            const matchesCategory = activeCategory === 'all' || card.dataset.category === activeCategory;
+            const searchableText = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase('pt-BR');
+            const matchesSearch = searchableText.includes(searchTerm);
+            const isVisible = matchesCategory && matchesSearch;
+
+            card.hidden = !isVisible;
+            if (isVisible) visibleCount += 1;
         });
-    });
 
-    // Efeito de header ao rolar
-    const header = document.querySelector('.glass-nav');
-    
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 100) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
-
-    // Animação de contagem para estatísticas
-    const statNumbers = document.querySelectorAll('.stat-number');
-    
-    const animateCounters = () => {
-        statNumbers.forEach(stat => {
-            const target = parseInt(stat.getAttribute('data-count'));
-            const duration = 2000;
-            const step = target / (duration / 16);
-            let current = 0;
-            
-            const counter = setInterval(() => {
-                current += step;
-                if (current >= target) {
-                    clearInterval(counter);
-                    stat.textContent = target + '+';
-                } else {
-                    stat.textContent = Math.floor(current);
-                }
-            }, 16);
-        });
+        count.textContent = `${visibleCount} ${visibleCount === 1 ? 'projeto' : 'projetos'}`;
+        emptyState.hidden = visibleCount > 0;
     };
-    
-    // Observador de interseção para animações
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                if (entry.target.classList.contains('about-stats')) {
-                    animateCounters();
-                }
-                observer.unobserve(entry.target);
-            }
+
+    searchInput.addEventListener('input', filterProjects);
+
+    filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            activeCategory = button.dataset.filter;
+
+            filterButtons.forEach((filterButton) => {
+                const isActive = filterButton === button;
+                filterButton.classList.toggle('is-active', isActive);
+                filterButton.setAttribute('aria-pressed', String(isActive));
+            });
+
+            filterProjects();
         });
-    }, { threshold: 0.5 });
-    
-    // Observa os elementos que devem ser animados
-    document.querySelectorAll('.about-stats, .skill-card, .project-card').forEach(el => {
-        observer.observe(el);
     });
 
-    // Validação do formulário de contato
-    const contactForm = document.getElementById('contactForm');
-    
-    if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Validação simples
-            const name = this.querySelector('#name');
-            const email = this.querySelector('#email');
-            const message = this.querySelector('#message');
-            
-            if (!name.value.trim()) {
-                alert('Por favor, insira seu nome');
-                name.focus();
-                return;
-            }
-            
-            if (!email.value.trim() || !email.value.includes('@')) {
-                alert('Por favor, insira um e-mail válido');
-                email.focus();
-                return;
-            }
-            
-            if (!message.value.trim()) {
-                alert('Por favor, insira sua mensagem');
-                message.focus();
-                return;
-            }
-            
-            // Simulação de envio
-            alert('Mensagem enviada com sucesso! Entrarei em contato em breve.');
-            this.reset();
-        });
-    }
-});
+    filterProjects();
+}
