@@ -35,6 +35,10 @@ header h1 {
     cursor: pointer;
 }
 
+.cart {
+    display: none;
+}
+
 main {
     padding: 20px;
 }
